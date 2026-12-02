@@ -1,0 +1,6 @@
+# Public showcase only. Everything else in this folder (private/ notes, the working EFI
+# with real serial numbers, Apple recovery images, downloads, zips and scripts) stays local.
+*
+!.gitignore
+!README.md
+!PROCESS.md
